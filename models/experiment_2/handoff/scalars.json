@@ -1,0 +1,17 @@
+{
+    "SEED": 42,
+    "lstm_raw_val_r2": 0.9424999356269836,
+    "lstm_raw_val_mae": 1253545.25,
+    "lstm_raw_val_rmse": 3067942.2801350094,
+    "gb_matched_r2": 0.9391006585529904,
+    "gb_matched_mae": 1240155.565185263,
+    "gb_matched_rmse": 3157324.9172963467,
+    "lstm_matched_r2": 0.9424999356269836,
+    "lstm_matched_mae": 1253545.25,
+    "lstm_matched_rmse": 3067942.2801350094,
+    "r2_difference": 0.0033992770739932343,
+    "mae_difference": 13389.684814736946,
+    "rmse_difference": -89382.6371613373,
+    "mae_improvement_pct": 1.079677839669792,
+    "rmse_improvement_pct": -2.830961003464815
+}

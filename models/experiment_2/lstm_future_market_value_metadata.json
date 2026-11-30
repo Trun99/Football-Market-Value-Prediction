@@ -1,0 +1,47 @@
+{
+    "experiment": "Experiment 2 - Future Market Value Prediction",
+    "model_name": "LSTM",
+    "model_type": "Sequence-based Deep Learning Regression",
+    "forecast_horizon": "Approximately 6 months",
+    "sequence_length": 3,
+    "sequence_structure": [
+        "t-2",
+        "t-1",
+        "t"
+    ],
+    "features": [
+        "current_market_value",
+        "age_at_snapshot",
+        "minutes_last_6m",
+        "goals_last_6m"
+    ],
+    "number_of_features": 4,
+    "maximum_allowed_gap_days": 240,
+    "target": "future_market_value",
+    "target_preprocessing": "StandardScaler fitted on training target only",
+    "feature_preprocessing": "StandardScaler fitted on training features only",
+    "training_sequences": 95567,
+    "validation_sequences": 7037,
+    "test_sequences": 8940,
+    "validation_metrics": {
+        "r2": 0.9424999356269836,
+        "mae_eur": 1253545.25,
+        "rmse_eur": 3067942.2801350094
+    },
+    "test_metrics": {
+        "r2": 0.9328393936157227,
+        "mae_eur": 1440196.375,
+        "rmse_eur": 3466275.8473774125
+    },
+    "matched_gradient_boosting_test": {
+        "samples": 8940,
+        "r2": 0.9270160469972836,
+        "mae_eur": 1480966.8414605472,
+        "rmse_eur": 3613429.0198121867
+    },
+    "matched_lstm_improvement": {
+        "r2_difference": 0.005823346618439085,
+        "mae_improvement_percent": 2.752962815854733,
+        "rmse_improvement_percent": 4.072396929009629
+    }
+}

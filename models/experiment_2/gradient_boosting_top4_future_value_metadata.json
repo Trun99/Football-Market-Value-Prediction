@@ -1,0 +1,23 @@
+{
+    "experiment": "Experiment 2 - Future Market Value Prediction",
+    "task": "Predict football player market value approximately six months ahead",
+    "model": "GradientBoostingRegressor",
+    "features": [
+        "current_market_value",
+        "age_at_snapshot",
+        "minutes_last_6m",
+        "goals_last_6m"
+    ],
+    "n_features": 4,
+    "forecast_horizon": "approximately 6 months",
+    "test_metrics": {
+        "r2": 0.917539002833513,
+        "mae_eur": 1423910.8289965272,
+        "rmse_eur": 3566903.6977124284
+    },
+    "persistence_baseline_test": {
+        "r2": 0.9040036567545772,
+        "mae_eur": 1473425.908923981,
+        "rmse_eur": 3848526.114888347
+    }
+}

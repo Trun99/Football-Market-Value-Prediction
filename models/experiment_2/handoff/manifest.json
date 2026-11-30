@@ -1,0 +1,45 @@
+{
+    "generated_by": "Phase 5 hand-off construction (verified float32 path)",
+    "consumed_by": "14_Final_Model_Comparison_and_Deployment.ipynb",
+    "source_model": "models/experiment_2/lstm_future_market_value.keras",
+    "model_reloaded_not_trained": true,
+    "dtype": "float32",
+    "dataset": "data/processed/temporal_market_value_dataset.csv",
+    "parameters": {
+        "SEQUENCE_LENGTH": 3,
+        "MAX_GAP_DAYS": 240,
+        "TRAIN_END_SNAPSHOT": "2023-08-03",
+        "TRAIN_END_TARGET": "2023-12-30",
+        "VAL_START_SNAPSHOT": "2024-01-03",
+        "VAL_END_SNAPSHOT": "2024-07-19",
+        "VAL_END_TARGET": "2024-12-30",
+        "TEST_START_SNAPSHOT": "2025-01-01"
+    },
+    "counts": {
+        "sequences_total": 126356,
+        "train": 95567,
+        "validation": 7037,
+        "test": 8940,
+        "validation_nan_removed": 1
+    },
+    "validation_metrics": {
+        "r2": 0.9424999356269836,
+        "mae": 1253545.25,
+        "rmse": 3067942.2801350094,
+        "matches_deployment_metadata": true
+    },
+    "excluded_arrays": {
+        "y_val_pred": "Experiment A (Log Target) validation predictions. The Log Target LSTM was never saved by the original notebook, so this array cannot be reconstructed without retraining. It is not used by notebook 14; Experiment A cells in notebook 13 keep their stored outputs.",
+        "y_val_pred_raw_unclipped": "Experiment A (Log Target) unclipped validation predictions, excluded for the same reason as y_val_pred."
+    },
+    "files": [
+        "lstm_validation_state_handoff.joblib",
+        "val_sequences.csv",
+        "val_sequences_clean.csv",
+        "X_gb_matched.csv",
+        "scalars.json",
+        "feature_scaler.joblib",
+        "target_scaler.joblib",
+        "manifest.json"
+    ]
+}

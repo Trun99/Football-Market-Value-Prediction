@@ -1,6 +1,7 @@
+
 # Dataset
-data/*
-!data/README.md
+# data/*
+# !data/README.md
 
 # Virtual environment
 venv/
@@ -19,10 +20,13 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Models and temporary files
-models/
-*.pkl
-*.joblib
+# Models
+# models/
+# *.pkl
+# *.joblib
+
+# Temporary working files
+**/_work/
 
 # System and IDE
 .DS_Store

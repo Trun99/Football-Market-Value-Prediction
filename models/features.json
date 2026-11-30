@@ -1,0 +1,15 @@
+[
+    "total_goals",
+    "total_assists",
+    "total_yellow",
+    "total_red",
+    "total_minutes",
+    "total_games",
+    "goal_contribution",
+    "height_in_cm",
+    "age",
+    "international_caps",
+    "international_goals",
+    "position",
+    "sub_position"
+]

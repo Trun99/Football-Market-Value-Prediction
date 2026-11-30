@@ -55,7 +55,7 @@ render_html(
 
 
 # ============================================================
-# 4. PROJECT PATHS
+# 4. PROJECT PATHS - Lay du lieu va model tu muc nao?
 # ============================================================
 
 PROJECT_ROOT = (
@@ -221,7 +221,7 @@ if missing_files:
 
 
 # ============================================================
-# 14. LOAD DATA
+# 14. LOAD DATA - Keo data
 # ============================================================
 
 @st.cache_data
@@ -319,21 +319,21 @@ def load_data():
 
 
 # ============================================================
-# 15. LOAD MODELS
+# 15. LOAD MODELS - Keo models
 # ============================================================
 
 @st.cache_resource
 def load_models():
 
     gradient_boosting = (
-        joblib.load(
+        joblib.load(   # Load GB to train
             GB_MODEL_PATH
         )
     )
 
 
     lstm = (
-        keras.models.load_model(
+        keras.models.load_model( # Load LSTM to train 
             LSTM_MODEL_PATH,
             compile=False,
         )
@@ -363,7 +363,7 @@ def load_models():
 
 
 # ============================================================
-# 16. LOAD PROJECT RESOURCES
+# 16. LOAD PROJECT RESOURCES - The command calls 2 functions "KData-KModels" 
 # ============================================================
 
 try:
@@ -1124,7 +1124,7 @@ def predict_with_gradient_boosting(
 
 
 # ============================================================
-# 28. AUTOMATIC MODEL ROUTER
+# 28. AUTOMATIC MODEL ROUTER - Chon model de dua doan tren web
 # ============================================================
 
 def predict_player(
