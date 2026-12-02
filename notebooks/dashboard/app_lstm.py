@@ -683,7 +683,7 @@ def get_player_history(
 
 
 # ============================================================
-# 25. CHECK LSTM ELIGIBILITY
+# 25. CHECK LSTM ELIGIBILITY - Reject players with fewer than 3 snapshots.
 # ============================================================
 
 def get_lstm_sequence(
@@ -708,7 +708,7 @@ def get_lstm_sequence(
 
         return {
 
-            "eligible":
+            "eligible": # enough 3 snapshot to process
                 False,
 
             "reason":
@@ -1648,7 +1648,7 @@ snapshot_date = (
 )
 
 # ============================================================
-# 33b. FORECAST ACTION
+# 33b. FORECAST ACTION - Nut predict
 # ============================================================
 
 generate_forecast = st.button(
